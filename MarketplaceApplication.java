@@ -4,9 +4,12 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class MarketplaceApplication {
+public class
 
-	public static void main(String[] args) {
+MarketplaceApplication {
+
+	public static void
+    main(String[] args) {
 		SpringApplication.run(MarketplaceApplication.class, args);
 	}
 
