@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eMarketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+
+    <h1>eMarketplace</h1>
+
+    <div class="header-buttons">
+
+        <button class="big-add-btn"
+                onclick="location.href='new-item.html'">
+            + Add Product
+        </button>
+
+        <button class="logout-btn"
+                onclick="logout()">
+            Logout
+        </button>
+
+    </div>
+
+</div>
+
+<div class="sort-container">
+
+    <select id="sort" onchange="loadItems()">
+
+        <option value="dateDesc">
+            Date Descending
+        </option>
+
+        <option value="dateAsc">
+            Date Ascending
+        </option>
+
+        <option value="priceAsc">
+            Price Ascending
+        </option>
+
+        <option value="priceDesc">
+            Price Descending
+        </option>
+
+    </select>
+
+</div>
+
+<div id="items"></div>
+
+<div class="pagination">
+
+    <button onclick="previousPage()">
+        Previous
+    </button>
+
+    <span id="pageNumber">1</span>
+
+    <button onclick="nextPage()">
+        Next
+    </button>
+
+</div>
+
+<script src="index.js"></script>
+
+</body>
+</html>

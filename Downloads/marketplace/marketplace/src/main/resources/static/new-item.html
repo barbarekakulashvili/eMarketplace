@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eMarketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-container">
+
+    <h1>Sell on eMarketplace</h1>
+
+    <p id="loggedUser"></p>
+
+    <input type="text" id="name" placeholder="Product Name">
+
+    <input type="number" id="price" placeholder="Price">
+
+    <input type="file" id="photo" accept="image/*">
+
+    <textarea id="description" placeholder="Description"></textarea>
+
+    <button onclick="save()">Submit</button>
+
+    <button class="back-btn" onclick="history.back()">
+        ← Back
+    </button>
+
+</div>
+
+<script src="new-item.js"></script>
+
+</body>
+</html>

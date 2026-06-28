@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-container">
+    <h1>Login</h1>
+
+    <input type="text" id="usernameOrEmail" placeholder="Username or Email">
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+
+    <button onclick="location.href='register.html'">
+        Create Account
+    </button>
+    <button class="back-btn" onclick="history.back()">
+        ← Back
+    </button>
+</div>
+
+<script src="login.js"></script>
+
+</body>
+</html>
