@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-container">
+
+    <h1>Create Account</h1>
+
+    <input type="text"
+           id="username"
+           placeholder="Username">
+
+    <input type="email"
+           id="email"
+           placeholder="Email">
+
+    <input type="password"
+           id="password"
+           placeholder="Password">
+
+    <input type="date"
+           id="birthday">
+
+    <button onclick="register()">
+        Register
+    </button>
+
+    <button onclick="location.href='login.html'">
+        Login Instead
+    </button>
+    <button class="back-btn" onclick="history.back()">
+        ← Back
+    </button>
+</div>
+
+<script src="register.js"></script>
+
+</body>
+</html>
